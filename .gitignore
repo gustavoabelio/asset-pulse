@@ -1,0 +1,35 @@
+# Local tooling and Python environments
+/.tools/
+/.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Local data and experiment output. Keep split manifests and the ledger in Git.
+/data/
+/artifacts/
+/mlruns/
+/mlartifacts/
+/mlflow.db*
+
+# Editor and operating system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
