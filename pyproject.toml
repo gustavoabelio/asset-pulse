@@ -6,9 +6,12 @@ build-backend = "uv_build"
 name = "assetpulse"
 version = "0.1.0"
 description = "Predictive maintenance and decision analysis for simulated engine trajectories"
-readme = "README.md"
 requires-python = ">=3.12,<3.13"
-dependencies = []
+dependencies = [
+    "numpy>=2,<3",
+    "pandas>=2.2,<4",
+    "scikit-learn>=1.6,<2",
+]
 
 [dependency-groups]
 dev = [
