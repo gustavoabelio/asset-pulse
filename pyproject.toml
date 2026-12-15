@@ -18,6 +18,11 @@ dev = [
     "pytest>=9,<10",
     "ruff>=0.14,<1",
 ]
+eda = [
+    "ipykernel>=6.29,<8",
+    "matplotlib>=3.10,<4",
+    "nbclient>=0.10,<1",
+]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
