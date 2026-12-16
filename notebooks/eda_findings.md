@@ -97,7 +97,7 @@ To explore interactively, select `.venv/bin/python` as the notebook kernel
 in VS Code. The saved notebook includes the plots. Add `--inplace` to the
 execution command to refresh the saved outputs.
 
-The analysis resolves the M1 and M2 data questions. Protocol freeze and
-ADR acceptance await review and the authorized `protocol-v1-frozen` tag.
+The analysis resolves the M1 and M2 data questions. Protocol v1 and its six
+ADRs were accepted at the freeze on commit `f204b2a` (local tag `protocol-v1-frozen`).
 Cap selection and the cycle-index ablation belong to M5. No model was
 trained or scored here.

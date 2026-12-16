@@ -12,6 +12,21 @@ READING_COLUMNS = (
     *(f"setting_{i}" for i in range(1, 4)),
     *(f"sensor_{i}" for i in range(1, 22)),
 )
+MEASUREMENTS = [c for c in READING_COLUMNS if c.startswith(("setting_", "sensor_"))]
+SENSORS = [c for c in MEASUREMENTS if c.startswith("sensor_")]
+
+
+def measurement_variation(values: pd.DataFrame) -> pd.DataFrame:
+    """Apply the protocol's exclusion rules to training measurements only."""
+    stats = pd.DataFrame(
+        {
+            "distinct": values.nunique(),
+            "std": values.std(ddof=0),
+            "cutoff": 1e-3 * values.mean().abs(),
+        }
+    )
+    stats["drop"] = (stats["distinct"] <= 2) | (stats["std"] < stats["cutoff"])
+    return stats
 
 
 def parse_readings(raw: bytes, *, source: Literal["train", "test"]) -> pd.DataFrame:

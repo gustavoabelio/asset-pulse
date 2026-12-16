@@ -6,12 +6,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from assetpulse.core.cmapss import READING_COLUMNS
+from assetpulse.core.cmapss import MEASUREMENTS, SENSORS, measurement_variation
 from assetpulse.data import source, splits
 from assetpulse.data.fd001 import RAW_DIR
 
-MEASUREMENTS = [c for c in READING_COLUMNS if c.startswith(("setting_", "sensor_"))]
-SENSORS = [c for c in MEASUREMENTS if c.startswith("sensor_")]
 INITIAL_MARGIN = 0.10
 
 
@@ -46,16 +44,7 @@ def required_bins(counts: pd.DataFrame) -> int:
 
 def column_variation(training: pd.DataFrame) -> pd.DataFrame:
     """Apply the two exclusion rules to one fold's training measurements."""
-    values = training[MEASUREMENTS]
-    stats = pd.DataFrame(
-        {
-            "distinct": values.nunique(),
-            "std": values.std(ddof=0),
-            "cutoff": 1e-3 * values.mean().abs(),
-        }
-    )
-    stats["drop"] = (stats["distinct"] <= 2) | (stats["std"] < stats["cutoff"])
-    return stats
+    return measurement_variation(training[MEASUREMENTS])
 
 
 def fold_diagnostics(
