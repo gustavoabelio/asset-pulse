@@ -74,6 +74,7 @@ def cluster_intervals(
     *,
     resamples: int = RESAMPLES,
     seed: int = BOOTSTRAP_SEED,
+    prediction_columns: dict[str, tuple[str, ...]] | None = None,
 ) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Bootstrap the mean of fold scores with identical engine draws for all models."""
     if rows.empty or resamples < 1 or rows.duplicated(["engine_id", "cycle"]).any():
@@ -82,13 +83,20 @@ def cluster_intervals(
         raise ValueError("Missing engine, cycle or fold would invalidate the bootstrap")
     if rows.groupby("engine_id")["fold"].nunique().ne(1).any():
         raise ValueError("An engine cannot appear in multiple folds")
-    if not np.isfinite(rows[["true_rul", "capped_rul", *models]].to_numpy()).all():
+    groups = prediction_columns or {model: (model,) for model in models}
+    columns = tuple(col for name in models for col in groups[name])
+    if not all(groups[name] for name in models) or len(set(columns)) != len(columns):
+        raise ValueError("Each model requires distinct prediction columns")
+    if not np.isfinite(rows[["true_rul", "capped_rul", *columns]].to_numpy()).all():
         raise ValueError("All models must have finite predictions on the same observations")
     rng = np.random.default_rng(seed)
     draws = [
-        _fold_draws(fold, models, rng, resamples) for _, fold in rows.groupby("fold", sort=True)
+        _fold_draws(fold, columns, rng, resamples) for _, fold in rows.groupby("fold", sort=True)
     ]
-    means = np.mean(draws, axis=0)
+    # Take the square root per seed and fold before averaging scores. Never ensemble outputs.
+    boundaries = np.cumsum([len(groups[name]) for name in models])[:-1]
+    by_model = np.split(np.asarray(draws), boundaries, axis=-1)
+    means = np.stack([group.mean(axis=-1).mean(axis=0) for group in by_model], axis=-1)
 
     def interval(values: np.ndarray) -> dict[str, float]:
         low, high = np.quantile(values[1:], [0.025, 0.975])

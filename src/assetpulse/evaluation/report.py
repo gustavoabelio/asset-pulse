@@ -9,7 +9,9 @@ from assetpulse.evaluation.baselines import MODELS, TRUNCATIONS
 from assetpulse.evaluation.metrics import cluster_intervals, score
 
 
-def summarize(predictions: pd.DataFrame) -> dict[str, pd.DataFrame]:
+def summarize(
+    predictions: pd.DataFrame, prediction_columns: dict[str, tuple[str, ...]] | None = None
+) -> dict[str, pd.DataFrame]:
     """Report fold and pooled diagnostics separately from mean-fold headline metrics."""
     counts = predictions.groupby("engine_id")["test_like"].sum()
     if not counts.eq(TRUNCATIONS).all():
@@ -17,15 +19,17 @@ def summarize(predictions: pd.DataFrame) -> dict[str, pd.DataFrame]:
     sampled = predictions.loc[predictions["test_like"]]
     if not sampled["state"].eq("OK").all() or not sampled["true_rul"].gt(0).all():
         raise ValueError("Sampled cycles require a prediction before failure")
+    groups = prediction_columns or {model: (model,) for model in MODELS}
     scores, estimates, comparisons = [], [], []
     for view, rows in (("all_cycles", predictions), ("test_like", sampled)):
         eligible = rows.loc[rows["state"].eq("OK")]
-        headline, paired = cluster_intervals(eligible, MODELS)
+        headline, paired = cluster_intervals(eligible, tuple(groups), prediction_columns=groups)
         estimates.append(headline.assign(view=view))
         comparisons.append(paired.assign(view=view))
         for fold, group in [*rows.groupby("fold"), ("pooled", rows)]:
             valid = group.loc[group["state"].eq("OK")]
-            for model in MODELS:
+            for model, columns in groups.items():
+                diagnostics = [score(valid, column) for column in columns]
                 scores.append(
                     {
                         "view": view,
@@ -34,7 +38,7 @@ def summarize(predictions: pd.DataFrame) -> dict[str, pd.DataFrame]:
                         "observations": len(group),
                         "predictions": len(valid),
                         "coverage": len(valid) / len(group),
-                        **score(valid, model),
+                        **{key: np.mean([s[key] for s in diagnostics]) for key in diagnostics[0]},
                     }
                 )
     return {

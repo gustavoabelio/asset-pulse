@@ -12,6 +12,7 @@ dependencies = [
     "numpy>=2,<3",
     "pandas>=2.2,<4",
     "scikit-learn>=1.6,<2",
+    "xgboost-cpu==3.4.1",
 ]
 
 [dependency-groups]

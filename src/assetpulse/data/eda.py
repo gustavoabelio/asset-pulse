@@ -27,12 +27,18 @@ def window_constraint(root: Path = Path(".")) -> tuple[int, int]:
     return shortest, min(30, shortest)
 
 
-def quartile_counts(root: Path = Path(".")) -> pd.DataFrame:
-    """Use all 100 training lifetimes for the original edges, then count development only."""
+def development_bins(root: Path = Path(".")) -> pd.DataFrame:
+    """Reconstruct the original stratification bins, returning only development assignments."""
     folds = splits.development_folds((root / splits.SPLIT_PATH).read_bytes())
     keys = _cycle_keys(root, source.TRAIN)
     engines = splits.engine_table(keys.assign(source="train"))
     development = engines.join(folds, on="engine_id", how="inner", validate="one_to_one")
+    return development.set_index("engine_id")[["fold", "bin"]]
+
+
+def quartile_counts(root: Path = Path(".")) -> pd.DataFrame:
+    """Use all 100 training lifetimes for the original edges, then count development only."""
+    development = development_bins(root)
     counts = pd.crosstab(development["fold"], development["bin"])
     return counts.reindex(index=range(splits.N_FOLDS), columns=range(4), fill_value=0)
 

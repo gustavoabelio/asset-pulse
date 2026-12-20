@@ -1,0 +1,9 @@
+{
+  "seconds_per_fit": {
+    "default": 1.7988570640000034,
+    "random_forest": 8.243144556999994,
+    "xgboost": 1.91714235500001
+  },
+  "projected_seconds": 2975.1278805069996,
+  "trials": 30
+}

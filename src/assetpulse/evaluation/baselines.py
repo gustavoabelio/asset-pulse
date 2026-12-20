@@ -49,20 +49,22 @@ def _predict(
     return predictions, elapsed
 
 
-def predict_fold(dev: pd.DataFrame, fold: int) -> tuple[pd.DataFrame, str]:
+def predict_fold(
+    dev: pd.DataFrame, fold: int, *, cap: int = CAP, include_cycle: bool = False
+) -> tuple[pd.DataFrame, str]:
     """Fit on four engine groups. Preserve the fifth group's warm-up states for coverage."""
     training = dev.loc[dev["fold"] != fold]
     validation = dev.loc[dev["fold"] == fold]
     train_ids = training["engine_id"].unique()
     if validation.empty or set(train_ids).intersection(validation["engine_id"]):
         raise ValueError("Expected a non-empty validation fold with disjoint engine IDs")
-    processor = fit_preprocessor(dev, train_engine_ids=train_ids, include_cycle=False)
+    processor = fit_preprocessor(dev, train_engine_ids=train_ids, include_cycle=include_cycle)
     train = processor.transform(training).values
     batch = processor.transform(validation)
     valid = batch.values
-    target = training.set_index(KEYS).loc[train.index, "true_rul"].clip(upper=CAP).to_numpy()
+    target = training.set_index(KEYS).loc[train.index, "true_rul"].clip(upper=cap).to_numpy()
     result = validation.set_index(KEYS)[["fold", "true_rul"]].copy()
-    result["capped_rul"] = result["true_rul"].clip(upper=CAP)
+    result["capped_rul"] = result["true_rul"].clip(upper=cap)
     result["state"] = batch.state
 
     def cycle_only(frame: pd.DataFrame) -> np.ndarray:
@@ -86,8 +88,8 @@ def predict_fold(dev: pd.DataFrame, fold: int) -> tuple[pd.DataFrame, str]:
     return result, processor.spec.feature_spec_hash
 
 
-def cross_validate(dev: pd.DataFrame) -> tuple[pd.DataFrame, dict[int, str]]:
-    """Collect out-of-fold predictions. Only the pinned development assignment is eligible."""
+def validate_development(dev: pd.DataFrame) -> None:
+    """Only the pinned development assignment is eligible."""
     folds = splits.development_folds(splits.SPLIT_PATH.read_bytes())
     ids = dev["engine_id"]
     if (
@@ -96,6 +98,11 @@ def cross_validate(dev: pd.DataFrame) -> tuple[pd.DataFrame, dict[int, str]]:
         or not dev["fold"].equals(ids.map(folds))
     ):
         raise ValueError("Expected only FD001 development engines in their recorded folds")
+
+
+def cross_validate(dev: pd.DataFrame) -> tuple[pd.DataFrame, dict[int, str]]:
+    """Collect out-of-fold predictions."""
+    validate_development(dev)
     points = sample_truncations(dev.groupby("engine_id")["cycle"].max())
     predictions = []
     hashes = {}
