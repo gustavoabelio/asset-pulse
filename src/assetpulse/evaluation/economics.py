@@ -70,23 +70,28 @@ def predictive_grid(lives: np.ndarray, triggers: np.ndarray, lead: int) -> np.nd
     return np.vstack([lives, np.minimum(triggers + lead, lives)])
 
 
-def tune_policy(times: np.ndarray, folds: np.ndarray, ratio: float) -> tuple[np.ndarray, dict]:
-    """Fit each fold's policy exclusively on the other folds. Ties go to the first row."""
+def policy_index(times: np.ndarray, ratio: float) -> int:
+    """Minimize cost per operated cycle on a training fleet, keeping grid order for ties."""
     cost_ratio(ratio)
     lives = times[0]
     check_lives(lives)
     if (times <= 0).any() or (times > lives).any():
         raise ValueError("Invalid operated cycles")
+    failures = (times == lives).sum(axis=1)
+    rates = (failures * ratio + (times.shape[1] - failures)) / times.sum(axis=1)
+    return int(rates.argmin())
+
+
+def tune_policy(times: np.ndarray, folds: np.ndarray, ratio: float) -> tuple[np.ndarray, dict]:
+    """Fit each fold's policy exclusively on the other folds. Ties go to the first row."""
+    lives = times[0]
     if len(folds) != len(lives) or len(np.unique(folds)) < 2:
         raise ValueError("Policy tuning requires at least two disjoint folds")
     chosen = {}
     applied = np.empty_like(lives)
     for fold in np.unique(folds):
         held = folds == fold
-        train = times[:, ~held]
-        failures = (train == lives[~held]).sum(axis=1)
-        rates = (failures * ratio + (train.shape[1] - failures)) / train.sum(axis=1)
-        best = int(rates.argmin())
+        best = policy_index(times[:, ~held], ratio)
         chosen[int(fold)] = best
         applied[held] = times[best, held]
     return applied, chosen
