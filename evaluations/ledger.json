@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "dataset": "FD001_official_test",
+    "date": "2026-12-22T21:32:08.296115+00:00",
+    "evaluation": "final",
+    "evidence": "first final evaluation",
+    "protocol_version": "protocol-v1",
+    "candidate_run_id": "1a9a90309bbf469a99f900582fc8fb2c",
+    "evaluation_run_id": "b9ff8a5e5d1f4ab5945b02f4fd1cacd5",
+    "git_sha": "40275f66f34af8d630e28b60145e7051f4f99ade",
+    "model_version": "1",
+    "model_sha256": "5e957956b841b85fc76e8dedde62bbce42a6c9fd053dd05bfe98eaf7413041a0"
+  },
+  {
+    "dataset": "FD001_reserved",
+    "date": "2026-12-22T21:32:08.296115+00:00",
+    "evaluation": "final",
+    "evidence": "first final evaluation",
+    "protocol_version": "protocol-v1",
+    "candidate_run_id": "1a9a90309bbf469a99f900582fc8fb2c",
+    "evaluation_run_id": "b9ff8a5e5d1f4ab5945b02f4fd1cacd5",
+    "git_sha": "40275f66f34af8d630e28b60145e7051f4f99ade",
+    "model_version": "1",
+    "model_sha256": "5e957956b841b85fc76e8dedde62bbce42a6c9fd053dd05bfe98eaf7413041a0"
+  }
+]

@@ -1,0 +1,2092 @@
+{
+  "date": "2026-12-22T21:32:08.296115+00:00",
+  "evaluation": "final",
+  "evidence": "first final evaluation",
+  "protocol_version": "protocol-v1",
+  "candidate_run_id": "1a9a90309bbf469a99f900582fc8fb2c",
+  "evaluation_run_id": "b9ff8a5e5d1f4ab5945b02f4fd1cacd5",
+  "git_sha": "40275f66f34af8d630e28b60145e7051f4f99ade",
+  "model_version": "1",
+  "model_sha256": "5e957956b841b85fc76e8dedde62bbce42a6c9fd053dd05bfe98eaf7413041a0",
+  "model": "assetpulse-fd001",
+  "feature_spec_hash": "6f4d3a4913c13c3b8b6a414bdfa354befa74f775b9b8924bdf9686ab1d237486",
+  "rul_cap": 100,
+  "window": "30",
+  "bootstrap_seed": 2026,
+  "engine_resamples": 2000,
+  "reserved_all_cycles": {
+    "engines": 20,
+    "observations": 4081,
+    "predictions": 3501,
+    "coverage": 0.8578779710855182,
+    "headline": {
+      "mae_true": {
+        "estimate": 26.13003088708583,
+        "low": 21.073141034396134,
+        "high": 31.485816171254466
+      },
+      "rmse_true": {
+        "estimate": 39.509985073644074,
+        "low": 31.14580224927806,
+        "high": 46.784641590820726
+      },
+      "mae_capped": {
+        "estimate": 6.730430772832767,
+        "low": 5.699002013773588,
+        "high": 7.873711214227082
+      },
+      "rmse_capped": {
+        "estimate": 9.509689635079024,
+        "low": 8.153373883293968,
+        "high": 10.797900507192544
+      }
+    },
+    "diagnostics": {
+      "r2_true": 0.5096632654073494,
+      "r2_capped": 0.9178332020768661,
+      "bias_true": -19.133143797897063,
+      "nasa_mean": 617.6571371032628,
+      "nasa_median": 2.5302923685659358,
+      "n_0_25": 520.0,
+      "bias_true_0_25": 2.6947828986010647,
+      "rmse_true_0_25": 5.060641173165835,
+      "n_26_50": 500.0,
+      "bias_true_26_50": 7.242869056225031,
+      "rmse_true_26_50": 12.241749263149922,
+      "n_51_100": 1000.0,
+      "bias_true_51_100": 3.259742800418709,
+      "rmse_true_51_100": 12.370311333435117,
+      "n_above_100": 1481.0,
+      "bias_true_above_100": -50.82214778679364,
+      "rmse_true_above_100": 59.391042091958504
+    },
+    "latency_us": {
+      "median": 11525.401,
+      "p95": 15582.993
+    }
+  },
+  "reserved_test_like": {
+    "engines": 20,
+    "observations": 400,
+    "predictions": 400,
+    "coverage": 1.0,
+    "headline": {
+      "mae_true": {
+        "estimate": 24.11557169146618,
+        "low": 19.266899674823115,
+        "high": 29.767968623506857
+      },
+      "rmse_true": {
+        "estimate": 37.30548537159229,
+        "low": 29.13233670783736,
+        "high": 45.29984873506009
+      },
+      "mae_capped": {
+        "estimate": 6.89807169146618,
+        "low": 5.48443234825918,
+        "high": 8.495936452150948
+      },
+      "rmse_capped": {
+        "estimate": 9.956535899075686,
+        "low": 8.05861111647713,
+        "high": 11.73728067055254
+      }
+    },
+    "diagnostics": {
+      "r2_true": 0.5514138982268721,
+      "r2_capped": 0.9110150557393855,
+      "bias_true": -15.555880470487196,
+      "nasa_mean": 651.8601307482827,
+      "nasa_median": 2.3464040680382623,
+      "n_0_25": 65.0,
+      "bias_true_0_25": 3.1000089925731555,
+      "rmse_true_0_25": 5.124375762608724,
+      "n_26_50": 70.0,
+      "bias_true_26_50": 8.773381927472833,
+      "rmse_true_26_50": 13.563657359965656,
+      "n_51_100": 118.0,
+      "bias_true_51_100": 4.375158837729274,
+      "rmse_true_51_100": 12.544322332337456,
+      "n_above_100": 147.0,
+      "bias_true_above_100": -51.38951190807678,
+      "rmse_true_above_100": 59.67749305204576
+    },
+    "latency_us": {
+      "median": 11550.2485,
+      "p95": 16062.1101
+    }
+  },
+  "official_last_window": {
+    "engines": 100,
+    "observations": 100,
+    "predictions": 100,
+    "coverage": 1.0,
+    "headline": {
+      "mae_true": {
+        "estimate": 13.773091629500282,
+        "low": 11.49925432645149,
+        "high": 16.235735014562547
+      },
+      "rmse_true": {
+        "estimate": 18.239024419806405,
+        "low": 15.507232379343574,
+        "high": 20.908631744448808
+      },
+      "mae_capped": {
+        "estimate": 6.983091629500282,
+        "low": 5.800000218728897,
+        "high": 8.448075432946974
+      },
+      "rmse_capped": {
+        "estimate": 9.877322936557995,
+        "low": 7.9934455289516455,
+        "high": 11.820224582244197
+      }
+    },
+    "diagnostics": {
+      "r2_true": 0.8073612438447613,
+      "r2_capped": 0.916366561858123,
+      "bias_true": -6.57983033581734,
+      "nasa_mean": 4.23362828668987,
+      "nasa_median": 1.6091878942611604,
+      "n_0_25": 19.0,
+      "bias_true_0_25": 2.5569610399685216,
+      "rmse_true_0_25": 5.144459871983586,
+      "n_26_50": 14.0,
+      "bias_true_26_50": 6.816655340959707,
+      "rmse_true_26_50": 10.423494593450448,
+      "n_51_100": 34.0,
+      "bias_true_51_100": 1.0861768006701233,
+      "rmse_true_51_100": 13.444855332806453,
+      "n_above_100": 33.0,
+      "bias_true_above_100": -25.422075131435026,
+      "rmse_true_above_100": 27.577047635546727
+    },
+    "latency_us": {
+      "median": 12892.3495,
+      "p95": 18244.956649999996
+    }
+  },
+  "reserved_economics": {
+    "settings": [
+      {
+        "lead": 0,
+        "ratio": 1.2,
+        "interval": 335,
+        "threshold": 9,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005060120240480962,
+              "low": 0.0047025628967787446,
+              "high": 0.005450645853445796,
+              "undefined": 0
+            },
+            "cycles": 3992,
+            "failures": 1,
+            "planned": 19,
+            "avoided": 19,
+            "wasted": 89
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.1395687207748831,
+          "low": 0.12223266454288349,
+          "high": 0.15043813777318574,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8585537617775315,
+          "low": 0.7508864349300157,
+          "high": 0.926280056013795,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.000820791300807938,
+          "low": -0.0009346333615726704,
+          "high": -0.0006969032322885479,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 0,
+        "ratio": 2,
+        "interval": 150,
+        "threshold": 9,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0098015192354815,
+              "low": 0.009103270930522177,
+              "high": 0.010587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.007007007007007007,
+              "low": 0.006666666666666667,
+              "high": 0.007689735874289535,
+              "undefined": 0
+            },
+            "cycles": 2997,
+            "failures": 1,
+            "planned": 19,
+            "avoided": 19,
+            "wasted": 1084
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050645733096986575,
+              "low": 0.004711397465750346,
+              "high": 0.005473528687072517,
+              "undefined": 0
+            },
+            "cycles": 3949,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 132
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.2772130376587202,
+          "low": 0.20697167711402426,
+          "high": 0.3447698386332884,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9329152387267005,
+          "low": 0.9032255664353885,
+          "high": 0.9531136393099188,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0019424336973083494,
+          "low": -0.002621483941072212,
+          "high": -0.001388194247617806,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 0,
+        "ratio": 5,
+        "interval": 125,
+        "threshold": 9,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.02450379808870375,
+              "low": 0.022758177326305445,
+              "high": 0.02646955710824957,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050645733096986575,
+              "low": 0.004711397465750346,
+              "high": 0.005473528687072517,
+              "undefined": 0
+            },
+            "cycles": 3949,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 132
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3669283362876678,
+          "low": 0.31580891411593537,
+          "high": 0.4110753167812067,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9545778178502364,
+          "low": 0.9409610504107121,
+          "high": 0.9656802216584571,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029354266903013427,
+          "low": -0.003288602534249654,
+          "high": -0.002526471312927483,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 0,
+        "ratio": 10,
+        "interval": 125,
+        "threshold": 9,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0490075961774075,
+              "low": 0.04551635465261089,
+              "high": 0.05293911421649914,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050645733096986575,
+              "low": 0.004711397465750346,
+              "high": 0.005473528687072517,
+              "undefined": 0
+            },
+            "cycles": 3949,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 132
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3669283362876678,
+          "low": 0.31580891411593537,
+          "high": 0.4110753167812067,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9545778178502364,
+          "low": 0.9409610504107121,
+          "high": 0.9656802216584571,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029354266903013427,
+          "low": -0.003288602534249654,
+          "high": -0.002526471312927483,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 0,
+        "ratio": 20,
+        "interval": 125,
+        "threshold": 9,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.098015192354815,
+              "low": 0.09103270930522178,
+              "high": 0.10587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050645733096986575,
+              "low": 0.004711397465750346,
+              "high": 0.005473528687072517,
+              "undefined": 0
+            },
+            "cycles": 3949,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 132
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3669283362876678,
+          "low": 0.31580891411593537,
+          "high": 0.4110753167812067,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9545778178502364,
+          "low": 0.9409610504107121,
+          "high": 0.9656802216584571,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029354266903013427,
+          "low": -0.003288602534249654,
+          "high": -0.002526471312927483,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 0,
+        "ratio": 50,
+        "interval": 125,
+        "threshold": 9,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.2450379808870375,
+              "low": 0.22758177326305443,
+              "high": 0.26469557108249575,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050645733096986575,
+              "low": 0.004711397465750346,
+              "high": 0.005473528687072517,
+              "undefined": 0
+            },
+            "cycles": 3949,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 132
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3669283362876678,
+          "low": 0.31580891411593537,
+          "high": 0.4110753167812067,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9545778178502364,
+          "low": 0.9409610504107121,
+          "high": 0.9656802216584571,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029354266903013427,
+          "low": -0.003288602534249654,
+          "high": -0.002526471312927483,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 5,
+        "ratio": 1.2,
+        "interval": 335,
+        "threshold": 15,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050568900126422255,
+              "low": 0.0047058270156604505,
+              "high": 0.005462988254575253,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.14011799410029493,
+          "low": 0.13377672128570378,
+          "high": 0.1456090615366862,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8619326039504637,
+          "low": 0.8224673262612717,
+          "high": 0.8965164605027571,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0008240215286466745,
+          "low": -0.000904930896206089,
+          "high": -0.0007463660431718809,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 5,
+        "ratio": 2,
+        "interval": 150,
+        "threshold": 15,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0098015192354815,
+              "low": 0.009103270930522177,
+              "high": 0.010587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.007007007007007007,
+              "low": 0.006666666666666667,
+              "high": 0.007689735874289535,
+              "undefined": 0
+            },
+            "cycles": 2997,
+            "failures": 1,
+            "planned": 19,
+            "avoided": 19,
+            "wasted": 1084
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050568900126422255,
+              "low": 0.0047058270156604505,
+              "high": 0.005462988254575253,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.2783095539100595,
+          "low": 0.20926216365453404,
+          "high": 0.34577246865656436,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9366053852256734,
+          "low": 0.9068858118611969,
+          "high": 0.9568969823301703,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0019501169943647815,
+          "low": -0.0026356193439465107,
+          "high": -0.0013965744400527011,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 5,
+        "ratio": 5,
+        "interval": 125,
+        "threshold": 15,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.02450379808870375,
+              "low": 0.022758177326305445,
+              "high": 0.02646955710824957,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050568900126422255,
+              "low": 0.0047058270156604505,
+              "high": 0.005462988254575253,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.36788874841972186,
+          "low": 0.3171264681780934,
+          "high": 0.41177162304244375,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9570763660041579,
+          "low": 0.942553305081076,
+          "high": 0.9680331635226278,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029431099873577747,
+          "low": -0.00329417298433955,
+          "high": -0.0025370117454247476,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 5,
+        "ratio": 10,
+        "interval": 125,
+        "threshold": 15,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0490075961774075,
+              "low": 0.04551635465261089,
+              "high": 0.05293911421649914,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050568900126422255,
+              "low": 0.0047058270156604505,
+              "high": 0.005462988254575253,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.36788874841972186,
+          "low": 0.3171264681780934,
+          "high": 0.41177162304244375,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9570763660041579,
+          "low": 0.942553305081076,
+          "high": 0.9680331635226278,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029431099873577747,
+          "low": -0.00329417298433955,
+          "high": -0.0025370117454247476,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 5,
+        "ratio": 20,
+        "interval": 125,
+        "threshold": 15,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.098015192354815,
+              "low": 0.09103270930522178,
+              "high": 0.10587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050568900126422255,
+              "low": 0.0047058270156604505,
+              "high": 0.005462988254575253,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.36788874841972186,
+          "low": 0.3171264681780934,
+          "high": 0.41177162304244375,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9570763660041579,
+          "low": 0.942553305081076,
+          "high": 0.9680331635226278,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029431099873577747,
+          "low": -0.00329417298433955,
+          "high": -0.0025370117454247476,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 5,
+        "ratio": 50,
+        "interval": 125,
+        "threshold": 15,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.2450379808870375,
+              "low": 0.22758177326305443,
+              "high": 0.26469557108249575,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.0050568900126422255,
+              "low": 0.0047058270156604505,
+              "high": 0.005462988254575253,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.36788874841972186,
+          "low": 0.3171264681780934,
+          "high": 0.41177162304244375,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9570763660041579,
+          "low": 0.942553305081076,
+          "high": 0.9680331635226278,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0029431099873577747,
+          "low": -0.00329417298433955,
+          "high": -0.0025370117454247476,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 10,
+        "ratio": 1.2,
+        "interval": 335,
+        "threshold": 18,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005074854097944684,
+              "low": 0.004738157593346484,
+              "high": 0.005458552538246861,
+              "undefined": 0
+            },
+            "cycles": 3941,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 140
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.13706335109532275,
+          "low": 0.12826446911059208,
+          "high": 0.14440014529200332,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8431420380683248,
+          "low": 0.7876388722899459,
+          "high": 0.8883188735795098,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0008060574433442162,
+          "low": -0.0009009203276799264,
+          "high": -0.000712545165153883,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 10,
+        "ratio": 2,
+        "interval": 150,
+        "threshold": 21,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0098015192354815,
+              "low": 0.009103270930522177,
+              "high": 0.010587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.007007007007007007,
+              "low": 0.006666666666666667,
+              "high": 0.007689735874289535,
+              "undefined": 0
+            },
+            "cycles": 2997,
+            "failures": 1,
+            "planned": 19,
+            "avoided": 19,
+            "wasted": 1084
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005125576627370579,
+              "low": 0.004784688995215311,
+              "high": 0.005511274091756712,
+              "undefined": 0
+            },
+            "cycles": 3902,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 179
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.26850699275097023,
+          "low": 0.1967871485943776,
+          "high": 0.3382433349876887,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9036164653642514,
+          "low": 0.859369403465789,
+          "high": 0.9340488736658571,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.001881430379636428,
+          "low": -0.0025670142840711102,
+          "high": -0.0013147801266613149,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 10,
+        "ratio": 5,
+        "interval": 125,
+        "threshold": 21,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.02450379808870375,
+              "low": 0.022758177326305445,
+              "high": 0.02646955710824957,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005125576627370579,
+              "low": 0.004784688995215311,
+              "high": 0.005511274091756712,
+              "undefined": 0
+            },
+            "cycles": 3902,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 179
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.35930292157867766,
+          "low": 0.31109073853041097,
+          "high": 0.40191387559808617,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9347400157149327,
+          "low": 0.9205031905267799,
+          "high": 0.9478729336444852,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0028744233726294213,
+          "low": -0.0032153110047846893,
+          "high": -0.0024887259082432885,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 10,
+        "ratio": 10,
+        "interval": 125,
+        "threshold": 21,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0490075961774075,
+              "low": 0.04551635465261089,
+              "high": 0.05293911421649914,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005125576627370579,
+              "low": 0.004784688995215311,
+              "high": 0.005511274091756712,
+              "undefined": 0
+            },
+            "cycles": 3902,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 179
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.35930292157867766,
+          "low": 0.31109073853041097,
+          "high": 0.40191387559808617,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9347400157149327,
+          "low": 0.9205031905267799,
+          "high": 0.9478729336444852,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0028744233726294213,
+          "low": -0.0032153110047846893,
+          "high": -0.0024887259082432885,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 10,
+        "ratio": 20,
+        "interval": 125,
+        "threshold": 21,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.098015192354815,
+              "low": 0.09103270930522178,
+              "high": 0.10587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005125576627370579,
+              "low": 0.004784688995215311,
+              "high": 0.005511274091756712,
+              "undefined": 0
+            },
+            "cycles": 3902,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 179
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.35930292157867766,
+          "low": 0.31109073853041097,
+          "high": 0.40191387559808617,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9347400157149327,
+          "low": 0.9205031905267799,
+          "high": 0.9478729336444852,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0028744233726294213,
+          "low": -0.0032153110047846893,
+          "high": -0.0024887259082432885,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 10,
+        "ratio": 50,
+        "interval": 125,
+        "threshold": 21,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.2450379808870375,
+              "low": 0.22758177326305443,
+              "high": 0.26469557108249575,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005125576627370579,
+              "low": 0.004784688995215311,
+              "high": 0.005511274091756712,
+              "undefined": 0
+            },
+            "cycles": 3902,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 179
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.35930292157867766,
+          "low": 0.31109073853041097,
+          "high": 0.40191387559808617,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.9347400157149327,
+          "low": 0.9205031905267799,
+          "high": 0.9478729336444852,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0028744233726294213,
+          "low": -0.0032153110047846893,
+          "high": -0.0024887259082432885,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 20,
+        "ratio": 1.2,
+        "interval": 335,
+        "threshold": 30,
+        "persistence": 1,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.0058809115412889,
+              "low": 0.005461962558313307,
+              "high": 0.0063526937059798965,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005208596713021492,
+              "low": 0.004760743481254519,
+              "high": 0.005725024923211595,
+              "undefined": 0
+            },
+            "cycles": 3955,
+            "failures": 3,
+            "planned": 17,
+            "avoided": 17,
+            "wasted": 126
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.11432153392330384,
+          "low": 0.08824977423249235,
+          "high": 0.13698356200953787,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.7032462750757944,
+          "low": 0.5434313714424757,
+          "high": 0.8415208629496854,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.000672314828267408,
+          "low": -0.000795240552939524,
+          "high": -0.0005345778524012702,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 20,
+        "ratio": 2,
+        "interval": 150,
+        "threshold": 42,
+        "persistence": 5,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0098015192354815,
+              "low": 0.009103270930522177,
+              "high": 0.010587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.007007007007007007,
+              "low": 0.006666666666666667,
+              "high": 0.007689735874289535,
+              "undefined": 0
+            },
+            "cycles": 2997,
+            "failures": 1,
+            "planned": 19,
+            "avoided": 19,
+            "wasted": 1084
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005455962587685113,
+              "low": 0.004907945357231016,
+              "high": 0.00622479651890694,
+              "undefined": 0
+            },
+            "cycles": 3849,
+            "failures": 1,
+            "planned": 19,
+            "avoided": 19,
+            "wasted": 232
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.22135619641465312,
+          "low": 0.09564038712127448,
+          "high": 0.3154591396084138,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.7449381550230076,
+          "low": 0.3710759478034014,
+          "high": 0.897409818398557,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.0015510444193218937,
+          "low": -0.0023919994675134326,
+          "high": -0.0006488035875790988,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 20,
+        "ratio": 5,
+        "interval": 125,
+        "threshold": 42,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.02450379808870375,
+              "low": 0.022758177326305445,
+              "high": 0.02646955710824957,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005277044854881266,
+              "low": 0.004921108661030298,
+              "high": 0.005681898935345496,
+              "undefined": 0
+            },
+            "cycles": 3790,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 291
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3403693931398417,
+          "low": 0.28976263308181305,
+          "high": 0.38486141737121266,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8854837319288259,
+          "low": 0.8539000100846524,
+          "high": 0.9079105220476029,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.002722955145118734,
+          "low": -0.003078891338969702,
+          "high": -0.0023181010646545048,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 20,
+        "ratio": 10,
+        "interval": 125,
+        "threshold": 42,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.0490075961774075,
+              "low": 0.04551635465261089,
+              "high": 0.05293911421649914,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005277044854881266,
+              "low": 0.004921108661030298,
+              "high": 0.005681898935345496,
+              "undefined": 0
+            },
+            "cycles": 3790,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 291
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3403693931398417,
+          "low": 0.28976263308181305,
+          "high": 0.38486141737121266,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8854837319288259,
+          "low": 0.8539000100846524,
+          "high": 0.9079105220476029,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.002722955145118734,
+          "low": -0.003078891338969702,
+          "high": -0.0023181010646545048,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 20,
+        "ratio": 20,
+        "interval": 125,
+        "threshold": 42,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.098015192354815,
+              "low": 0.09103270930522178,
+              "high": 0.10587822843299828,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005277044854881266,
+              "low": 0.004921108661030298,
+              "high": 0.005681898935345496,
+              "undefined": 0
+            },
+            "cycles": 3790,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 291
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3403693931398417,
+          "low": 0.28976263308181305,
+          "high": 0.38486141737121266,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8854837319288259,
+          "low": 0.8539000100846524,
+          "high": 0.9079105220476029,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.002722955145118734,
+          "low": -0.003078891338969702,
+          "high": -0.0023181010646545048,
+          "undefined": 0
+        }
+      },
+      {
+        "lead": 20,
+        "ratio": 50,
+        "interval": 125,
+        "threshold": 42,
+        "persistence": 3,
+        "strategies": {
+          "corrective": {
+            "rate": {
+              "estimate": 0.2450379808870375,
+              "low": 0.22758177326305443,
+              "high": 0.26469557108249575,
+              "undefined": 0
+            },
+            "cycles": 4081,
+            "failures": 20,
+            "planned": 0,
+            "avoided": 0,
+            "wasted": 0
+          },
+          "preventive": {
+            "rate": {
+              "estimate": 0.008,
+              "low": 0.008,
+              "high": 0.008,
+              "undefined": 0
+            },
+            "cycles": 2500,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 1581
+          },
+          "predictive": {
+            "rate": {
+              "estimate": 0.005277044854881266,
+              "low": 0.004921108661030298,
+              "high": 0.005681898935345496,
+              "undefined": 0
+            },
+            "cycles": 3790,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 291
+          },
+          "oracle": {
+            "rate": {
+              "estimate": 0.004924895345973898,
+              "low": 0.004572447579854987,
+              "high": 0.005322086074341891,
+              "undefined": 0
+            },
+            "cycles": 4061,
+            "failures": 0,
+            "planned": 20,
+            "avoided": 20,
+            "wasted": 20
+          }
+        },
+        "saving": {
+          "estimate": 0.3403693931398417,
+          "low": 0.28976263308181305,
+          "high": 0.38486141737121266,
+          "undefined": 0
+        },
+        "captured_share": {
+          "estimate": 0.8854837319288259,
+          "low": 0.8539000100846524,
+          "high": 0.9079105220476029,
+          "undefined": 0
+        },
+        "vs_preventive": {
+          "estimate": -0.002722955145118734,
+          "low": -0.003078891338969702,
+          "high": -0.0023181010646545048,
+          "undefined": 0
+        }
+      }
+    ],
+    "break_even": [
+      {
+        "lead": 0,
+        "lower_at_first_ratio": true,
+        "brackets": []
+      },
+      {
+        "lead": 5,
+        "lower_at_first_ratio": true,
+        "brackets": []
+      },
+      {
+        "lead": 10,
+        "lower_at_first_ratio": true,
+        "brackets": []
+      },
+      {
+        "lead": 20,
+        "lower_at_first_ratio": true,
+        "brackets": []
+      }
+    ]
+  }
+}
